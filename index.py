@@ -31,12 +31,12 @@ places_or_things = [
 ]
 
 while True:
-    subject = random.choice(subjects)          # fixed: sujets → subjects
+    subject = random.choice(subjects)          
     action = random.choice(actions)
     place_or_thing = random.choice(places_or_things)
 
     headline = f"Breaking News: {subject} {action} {place_or_thing}"
-    print("\n" + headline)                    # fixed syntax
+    print("\n" + headline)                    
 
     user_input = input("\nDo you want another headline? (yes/no): ").lower()
     if user_input == "no":
